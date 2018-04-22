@@ -46,10 +46,25 @@
 
 ![Figura 5 - Espectro de frequência/Energia do sinal EMG](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/eletrodos.PNG)
 
-Na eletromiografia superficial, devido ao seu caráter não-invasivo, na maioria dos casos, eletrodos de superfície são usados em estudos cinesiológicos. Ainda na EMG superficial, temos a divisão em eletrodos passivos e ativos. Os eletrodos passivos são, normalmente, pratos de metal de diâmetro de até 1 cm, com algum eletrólito (gel, por exemplo) no área de contato com a pele. Estes captam o sinal diretamente e o transmitem ao bloco de processamento via cabo, sempre num eletrodo de captação em relação à um eletrodo de referência. Arranjos com mais de um eletrodo de captação são possíveis e apresentam vantagens. Para aquisição de superfície, eletrodos de Prata/Cloreto de Prata com gel já aplicado são os mais usados e recomendados para uso geral. 
+<p>Na eletromiografia superficial, devido ao seu caráter não-invasivo, na maioria dos casos, eletrodos de superfície são usados em estudos cinesiológicos. Ainda na EMG superficial, temos a divisão em eletrodos passivos e ativos. Os eletrodos passivos são, normalmente, pratos de metal de diâmetro de até 1 cm, com algum eletrólito (gel, por exemplo) no área de contato com a pele. Estes captam o sinal diretamente e o transmitem ao bloco de processamento via cabo, sempre num eletrodo de captação em relação à um eletrodo de referência. Arranjos com mais de um eletrodo de captação são possíveis e apresentam vantagens. Para aquisição de superfície, eletrodos de Prata/Cloreto de Prata com gel já aplicado são os mais usados e recomendados para uso geral. </p>
 
+<p>Já os eletrodos ativos possuem amplificação encapsulada no próprio sensor, que podem ser de arranjos monopolar, bipolar ou tripolar. No monopolar, um eletrodo é de referência e o outro de captação. No bipolar, são dois eletrodos de captação, mais um de referência e o sinal amplificado é a diferença entre os dois. Já no tripolar, são 3 eletrodos de captação, mais o de referência e três diferenciais são realizadas. Primeiro entre dois pares de eletrodos(a-b e b-c), e uma terceira dos sinais resultantes ((a-b) - (b-c)). Aquisição de múltiplos eletrodos apresentam vantagens quanto à imunidade à ruídos.</p>
 
-<p></p>
-<p></p>
-<p></p>
-<p></p>
+<p>Os eletrodos de referência são normalmente aplicados em protuberâncias ósseas, pois nesses locais os sinais emg são oriundos de músculos adjacentes e estas são poucos percebidos. Caso esses eletrodos fossem fixados em algum local com presença de músculos, o movimento do usuário geraria sinais emg que seriam recebidos pelos eletrodos e o sistema não mais teria uma referência.[Tese 7 PT]
+</p>
+
+<p>Eletrodos descartáveis comerciais são produzidos como eletrodos de gel molhado[?] ou eletrodos de gel adesivo. Geralmente, eletrodos de gel molhado tem melhores condições de condução e impedância do que os eletrodos de gel adesivos. Este último tem a vantagem que podem ser reposicionados em caso de erro.[ABC of EMG]
+</p>
+
+<p>Quanto à posição do sensoriamento, o mal posicionamento dos eletrodos na área de detecção implica na obtenção errônea dos sinais, de forma que esses podem não representar com fidelidade a realidade, podendo provocar, dessa forma, avaliações equivocadas. A amplitude e espectro de frequência do sinal EMG são afetados pela localização dos eletrodos em relação à zona de inervação, a junção miotendinosa e a extremidade lateral. O melhor local está na região entre a zona de inervação e a junção miotendinosa. nesta localização o sinal emg com maior amplitude é detectado.[TESE 5 PT]</p>
+
+<p>O fenômeno de crosstalk devido a proximidade entre os músculos pode ser minimizado selecionando o tamanho adequado dos eletrodos e a separação ideal entre eles. É preferível a escolha de áreas que não obstruam a visão ou a movimentação. Sempre que possível os pares de eletrodos devem ser posicionados paralelamente às fibras, maximizando ,dessa forma, a sensibilidade à seletividade. É preferível a escolha de regiões de fácil localização, ou seja, que possuam boas referências anatômicas, para facilitar o posicionamento dos eletrodos durante os experimentos.[TESE 5 PT]
+</p>
+
+![Figura 6 - Disposição correta dos eletrodos na musculatura](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+
+<p>AMPLIFICAÇÃO</p>
+<p>FILTRAGEM DO SINAL</p>
+<p>RETIFICAÇÃO</p>
+<p>DETECTOR DE PICO [?]</p>
+<p>SOMADOR DC</p>
