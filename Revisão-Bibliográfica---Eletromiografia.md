@@ -75,7 +75,7 @@ Para isso, existem topologias de circuito que fazem uso de amplificadores operac
 
 <p>O amplificador de instrumentação (figura 4) é um tipo específico de amplificador com algumas vantagens, tais como: resistência de entrada extremamente alta, resistência de saída menos e ganho de tensão em malha aberta maior que os amplificadores operacionais comuns; razão de rejeição de modo comum (CMRR: Commom-Mode Rejection Ratio) superior a 100 dB; tensão de offset de entrada e drift muito baixos (JÚNIOR, 2003 apud BARION;DOURADO, 2015).<p>
 
-![Figura 5 - Topologia do circuito do amplificador de instrumentação](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/eletrodos.PNG)
+![Figura 5 - Topologia do circuito do amplificador de instrumentação](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/AOP INSTR.png)
 Fonte: FRANCO, 1998 apud PEPINO, 2007.
 
 <p>Este circuito é composto por dois estágios, sendo o primeiro composto pelos AOPs A1 e A2 e seus resistores, conectados na  configuração não-inversora, e o segundo pelo AOP A3 formando um amplificador diferencial, zerando o ganho de modo comum e fornecendo na sua saída o ganho diferencial total expresso na equação 1 (SEDRA;SMITH apud BARION;DOURADO, 2015). Nota-se que o ganho pode ser variado mudando-se o valor do resistor Rg.<p>
