@@ -51,6 +51,9 @@ Fonte:Vilela, 2004 apud Caparelli, 2007.
 
 <p>Sendo o componente físico no início da cadeia de aquisição do sinal, o eletrodo é na verdade um transdutor, pois no neurônio a corrente é transportada por íons e nos equipamentos eletrônicos ela é transportada por elétrons, por isso o eletrodo deve transformar a corrente iônica em corrente eletrônica. Isso ocorre no eletrólito, solução de sais que se desassociam em forma de íons, próximo a superfície do eletrodo. Esse eletrólito pode ser o gel utilizado em eletrodos de superfície ou até mesmo a própria transpiração sob o eletrodo (BAHILL,1981 apud LIMOLI, 2017).<p>
 
+![Figura 5 - Eletrodos](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/eletrods.eletrodos.png)
+Fonte:Barros, 2005.
+
 <p>Ainda segundo Bahill (1981 apud LIMOLI, 2017) “O eletrodo mais comumente utilizado para captar sinais mioelétricos é o eletrodo de prata-cloreto de prata (Ag/AgCl)”. E como foi dito por Barros (2005, p. 31) “Geralmente ainda é necessário remover a camada superficial da pele abrasivamente e realizar a raspagem do pelo (tricotomia) na área onde o eletrodo será posicionado”.<p>
 
 <p>Como dito por Konrad (2006, p.16, tradução nossa) “Com relação aos eletrodos, a principal caracterização é a profundidade de aquisição do sinal, que pode ser superficial e intramuscular. Na intramuscular, para músculos mais profundos (cobertos por músculos de superfície ou ossos), eletrodos de fio fino ou agulha são inevitáveis”.<p>
