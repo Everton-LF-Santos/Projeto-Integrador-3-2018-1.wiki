@@ -126,3 +126,7 @@ Fonte: LIMOLI (2017, p. 37).
 <h4> Conversão Analógica-Digital<h4>
 
 <p>A conversão analógica-digital consiste em representar uma magnitude de tensão usando informações binárias, ou bits. A vantagem desta transformação é a gama de opções de processamento que surgem uma vez que o valor da grandeza física - neste caso, tensão elétrica -  está representado digitalmente.<p>
+
+<p>Dentre as características importantes da conversão analógica-digital, a resolução ou tamanho de passo diz respeito ao menor variação necessária no sinal analógico para que haja um incremento ou decremento no valor digital. Por exemplo, se um conversor possui 8 bits de resolução para representar sinais de 0 a 5 V, então a saída binária aumentará ou diminuirá seu valor a cada variação de 5V256 degraus0,1953 V/degrau. A resolução percentual corresponde a razão entre o menor passo e a escala completa que, no exemplo prévio, seria 0,1953 V5 V3,9 %. <p>
+
+<p>O tempo de conversão também é um fator importante da conversão A/D. Está associado ao intervalo de tempo entre o inicio da conversão quando o valor análogico é detectado na entrada até a disponibilidade do dado digital na saída de forma estável. Quanto menor o tempo de conversão, geralmente mais fiel serão à onda real serão os dados adquiridos.<p>
