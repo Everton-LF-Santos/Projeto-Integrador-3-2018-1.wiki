@@ -83,7 +83,7 @@ Fonte: FRANCO, 1998 apud PEPINO, 2007.
 AD=VoV1- V2=R2R11+2R3Rg
 
 <p>De acordo com a Sociedade Internacional de Eletrofisiologia e Cinesiologia (ISEK, do inglês International Society of Electrophysiology and Kinesiology) e com  as Recomendações Europeias para Eletromiografia de Superfície (SENIAM, do inglês European Recommendations for Surface Electromyography):<p>
-> Amplificadores de sinais mioelétricos de superfície agem como amplificadores diferenciais e seu principal propósito é rejeitar ruídos. A amplificação diferencial detecta as diferenças de potencial entre os eletrodos e cancela as interferências externas. Tipicamente os sinais de ruído alcançam diferentes eletrodos sem desvio de fase. Os “sinais de modo comum” possuem mesma fase e amplitude. O termo ganho de modo comum refere a relação de entrada e saída de sinais de modo comum. A taxa de rejeição de modo comum representa a relação entre a parcela diferencial e de modo comum do sinal e é, por conseguinte, um critério para a qualidade da escolha de técnica de amplificação. Esta taxa  deve ser a mais alta  possível, porque a eliminação de sinais interferentes é de grande importância na qualidade da aquisição. Valores acima de 95 dB são considerados aceitáveis (SENIAM, ISEK apud KONRAD, 2006, tradução nossa).
+Amplificadores de sinais mioelétricos de superfície agem como amplificadores diferenciais e seu principal propósito é rejeitar ruídos. A amplificação diferencial detecta as diferenças de potencial entre os eletrodos e cancela as interferências externas. Tipicamente os sinais de ruído alcançam diferentes eletrodos sem desvio de fase. Os “sinais de modo comum” possuem mesma fase e amplitude. O termo ganho de modo comum refere a relação de entrada e saída de sinais de modo comum. A taxa de rejeição de modo comum representa a relação entre a parcela diferencial e de modo comum do sinal e é, por conseguinte, um critério para a qualidade da escolha de técnica de amplificação. Esta taxa  deve ser a mais alta  possível, porque a eliminação de sinais interferentes é de grande importância na qualidade da aquisição. Valores acima de 95 dB são considerados aceitáveis (SENIAM, ISEK apud KONRAD, 2006, tradução nossa).
 
 <h4>Filtragem do sinal<h4>
 
@@ -122,3 +122,7 @@ Fonte: LIMOLI (2017, p. 37).
   * Exigem fontes de alimentação;
   * A resposta em frequência está limitada à capacidade de resposta dos amplificadores operacionais utilizados;
   * Não podem ser utilizados em sistemas de média e alta potência;
+
+<h4> Conversão Analógica-Digital<h4>
+
+<p>A conversão analógica-digital consiste em representar uma magnitude de tensão usando informações binárias, ou bits. A vantagem desta transformação é a gama de opções de processamento que surgem uma vez que o valor da grandeza física - neste caso, tensão elétrica -  está representado digitalmente.<p>
