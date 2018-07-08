@@ -64,6 +64,61 @@ Fonte:Vilela, 2004 apud Caparelli, 2007.
 
 <p>Quanto à posição do sensoriamento, o mau posicionamento dos eletrodos na área de detecção implica na obtenção errônea dos sinais, de forma que esses podem não representar com fidelidade a realidade, podendo provocar, dessa forma, avaliações equivocadas. A amplitude e espectro de frequência do sinal EMG são afetados pela localização dos eletrodos em relação à zona de inervação, a junção miotendinosa e a extremidade lateral. O melhor local está na região entre a zona de inervação e a junção miotendinosa; nessa localização o sinal mioelétrico com maior amplitude é detectado (CAPARELLI, 2007, p.25).<p>
 
-![Figura 5 - Espectro de frequência/Energia do sinal EMG](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/eletrodos.PNG)
+<h3> Condicionamento do sinal <h3>
 
-![Figura 6 - Disposição correta dos eletrodos na musculatura](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+<p>A seguir serão discutidos as etapas de condicionamento necessárias após a aquisição de um sinal mioelétrico via eletrodo de superfície. Vale ressaltar que um circuito específico de gerenciamento de energia para a alimentação do sistema de aquisição é necessário e importante, mas não será discutido neste trabalho, que foca no desenvolvimento do sistema de aquisição em si.<p>
+
+<h4> Amplificação do sinal mioelétrico <h4>
+
+<p>Como já dito anteriormente, o sinal elétrico captado na superfície muscular possui amplitude da ordem de dezenas de microvolts, podendo chegar a poucas unidades de volts. Logo, é necessário que haja um aumento da magnitude deste sinal de modo que se torne possível processá-lo e analisá-lo (BRONZINO, 2006, p.939, tradução nossa). 
+Para isso, existem topologias de circuito que fazem uso de amplificadores operacionais, componentes capazes de, dentre diversas funções, amplificar sinais de tensão.<p>
+
+<p>O amplificador de instrumentação (figura 4) é um tipo específico de amplificador com algumas vantagens, tais como: resistência de entrada extremamente alta, resistência de saída menos e ganho de tensão em malha aberta maior que os amplificadores operacionais comuns; razão de rejeição de modo comum (CMRR: Commom-Mode Rejection Ratio) superior a 100 dB; tensão de offset de entrada e drift muito baixos (JÚNIOR, 2003 apud BARION;DOURADO, 2015).<p>
+
+![Figura 5 - Topologia do circuito do amplificador de instrumentação](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/eletrodos.PNG)
+Fonte: FRANCO, 1998 apud PEPINO, 2007.
+
+<p>Este circuito é composto por dois estágios, sendo o primeiro composto pelos AOPs A1 e A2 e seus resistores, conectados na  configuração não-inversora, e o segundo pelo AOP A3 formando um amplificador diferencial, zerando o ganho de modo comum e fornecendo na sua saída o ganho diferencial total expresso na equação 1 (SEDRA;SMITH apud BARION;DOURADO, 2015). Nota-se que o ganho pode ser variado mudando-se o valor do resistor Rg.<p>
+
+AD=VoV1- V2=R2R11+2R3Rg
+
+<p>De acordo com a Sociedade Internacional de Eletrofisiologia e Cinesiologia (ISEK, do inglês International Society of Electrophysiology and Kinesiology) e com  as Recomendações Europeias para Eletromiografia de Superfície (SENIAM, do inglês European Recommendations for Surface Electromyography):<p>
+> _<p>Amplificadores de sinais mioelétricos de superfície agem como amplificadores diferenciais e seu principal propósito é rejeitar ruídos. A amplificação diferencial detecta as diferenças de potencial entre os eletrodos e cancela as interferências externas. Tipicamente os sinais de ruído alcançam diferentes eletrodos sem desvio de fase. Os “sinais de modo comum” possuem mesma fase e amplitude. O termo ganho de modo comum refere a relação de entrada e saída de sinais de modo comum. A taxa de rejeição de modo comum representa a relação entre a parcela diferencial e de modo comum do sinal e é, por conseguinte, um critério para a qualidade da escolha de técnica de amplificação. Esta taxa  deve ser a mais alta  possível, porque a eliminação de sinais interferentes é de grande importância na qualidade da aquisição. Valores acima de 95 dB são considerados aceitáveis (SENIAM, ISEK apud KONRAD, 2006, tradução nossa)._<p>
+
+<h4>Filtragem do sinal<h4>
+
+<p>Outra etapa importante no condicionamento do sinal mioelétrico captado é a filtragem do sinal. Como foi descrito no item anterior, a topologia de amplificador de instrumentação já realiza a separação de certas interferências no sinal, devido seu princípio de funcionamento. Ainda assim, é necessário realizar a filtragem do sinal mioelétrico amplificado, de modo a garantir que apenas as componentes de frequência que possuem informações válidas para análise sejam consideradas.<p>
+
+<p>Filtros são circuitos que processam sinais em uma base dependente da frequência. A maneira com que o circuito se comporta em relação à variação de frequência é chamada de resposta em frequência, a qual pode ser expressa em termos da função de transferência H(jw) onde w = 2f é a frequência  em radianos por segundo (rad/s) e j é um número complexo (WEBSTER, 1985 apud PEPINO, 2007).<p>
+
+<p>Pode-se, formalmente, definir um filtro como sendo um quadripolo capaz de atenuar determinadas frequências do espectro do sinal de entrada e permitir a passagem das demais (FRANCO, 1998 apud PEPINO, 2007).<p>
+
+<p>Os filtros mais utilizados são: passa-baixa (deixa passar apenas frequências abaixo da frequência de corte fc), passa-alta (deixa passar apenas frequências acima da frequência de corte fc), passa-faixa (deixa passar a faixa de frequência entre f1e f2) e rejeita-faixa (rejeita apenas às frequências entre  f1e f2) (SEDRA;SMITH, 2007 apud LIMOLI, 2017). Na figura 5, é possível visualizar o comportamento destes principais filtros. A frequência de corte é definida como sendo a frequência para a qual a potência do sinal cai pela metade, o que é equivalente a uma atenuação de 3 decibéis (dB), como mostra a figura 11 (HUGHES, 1986 apud LIMOLI, 2017). Este conceito pode ser visualizado na figura 6.<p>
+
+![Figura 6 - Principais estruturas de filtros](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+Fonte: LIMOLI (2017, p. 37).
+
+![Figura 7 - Conceito de frequência de corte](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+Fonte: LIMOLI (2017, p. 37).
+
+<p>Nos filtros reais, a reta que liga a faixa de passagem da à faixa de bloqueio não é vertical como mostra a figura anterior, mas sim uma reta com inclinação proporcional a ordem do filtro. Essa ordem do filtro está relacionada com o grau da função de transferência (que é uma função matemática no domínio da frequência que caracteriza o filtro), quanto maior a ordem maior será o grau de inclinação da reta e mais complexo será o cálculo dos componentes utilizados. A função de transferência geral de um filtro de ordem n é dada por (CARTER, MANCINI, 2009 apud LIMOLI, 2017):<p>
+
+<p>H(s)=G(1+a1s+b1s2)(1+a2s+b2s2)...(1+ans+bns2)<p>
+
+<p>Sendo G o ganho do filtro e os a e b coeficientes tabelados para cada tipo de aproximação de filtros (sendo os mais comuns o de Butterworth, Tschebyscheff e Bessel). Os mais comuns são os de primeira e segunda ordem. O grau de inclinação do filtro pode ser obtido multiplicando 20 dB/déc pela ordem do filtro (CARTER;MANCINI, 2009 apud LIMOLI, 2017)(PACTITIS, 2008 apud LIMOLI, 2017).<p>
+<p>O comportamento real dos filtros de primeira e segunda ordem pode ser visualizado na figura 7.<p>
+
+![Figura 7 - Grau de inclinação de filtros de primeira e segunda ordem.](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+Fonte: LIMOLI (2017, p. 37).
+
+<p>Um filtro pode ser construído utilizando-se componentes passivos, como resistores, capacitores e indutores. Já para a implementação de um filtro ativo, além dos componentes citados, inclui-se um amplificador operacional que será responsável por produzir um amplificação do sinal, desacoplamento dos sistemas e isolamento do sinal (PEPINO, 2007, p.47).<p>
+<p>Os filtros ativos possuem uma série de vantagens desvantagens em relação aos filtros passivos (PERTENCE JR, 1998 apud PEPINO, 2007):<p>
+
+* Vantagens
+* * Eliminação dos indutores que, em baixas frequências são volumosos, pesados e caros;
+* * Grande flexibilidade e facilidade de projetos, principalmente envolvendo filtros complexos;
+
+* Desvantagens
+* * Exigem fontes de alimentação;
+* * A resposta em frequência está limitada à capacidade de resposta dos amplificadores operacionais utilizados;
+* * Não podem ser utilizados em sistemas de média e alta potência;
