@@ -108,7 +108,7 @@ Fonte: LIMOLI (2017, p. 37).
 <p>Sendo G o ganho do filtro e os a e b coeficientes tabelados para cada tipo de aproximação de filtros (sendo os mais comuns o de Butterworth, Tschebyscheff e Bessel). Os mais comuns são os de primeira e segunda ordem. O grau de inclinação do filtro pode ser obtido multiplicando 20 dB/déc pela ordem do filtro (CARTER;MANCINI, 2009 apud LIMOLI, 2017)(PACTITIS, 2008 apud LIMOLI, 2017).<p>
 <p>O comportamento real dos filtros de primeira e segunda ordem pode ser visualizado na figura 7.<p>
 
-![Figura 7 - Grau de inclinação de filtros de primeira e segunda ordem.](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+![Figura 7 - Grau de inclinação de filtros de primeira e segunda ordem.](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/1_x_2.png)
 Fonte: LIMOLI (2017, p. 37).
 
 <p>Um filtro pode ser construído utilizando-se componentes passivos, como resistores, capacitores e indutores. Já para a implementação de um filtro ativo, além dos componentes citados, inclui-se um amplificador operacional que será responsável por produzir um amplificação do sinal, desacoplamento dos sistemas e isolamento do sinal (PEPINO, 2007, p.47).<p>
