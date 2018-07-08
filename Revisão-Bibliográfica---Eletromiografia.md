@@ -115,10 +115,10 @@ Fonte: LIMOLI (2017, p. 37).
 <p>Os filtros ativos possuem uma série de vantagens desvantagens em relação aos filtros passivos (PERTENCE JR, 1998 apud PEPINO, 2007):<p>
 
 * Vantagens
-* * Eliminação dos indutores que, em baixas frequências são volumosos, pesados e caros;
-* * Grande flexibilidade e facilidade de projetos, principalmente envolvendo filtros complexos;
+  * Eliminação dos indutores que, em baixas frequências são volumosos, pesados e caros;
+  * Grande flexibilidade e facilidade de projetos, principalmente envolvendo filtros complexos;
 
 * Desvantagens
-* * Exigem fontes de alimentação;
-* * A resposta em frequência está limitada à capacidade de resposta dos amplificadores operacionais utilizados;
-* * Não podem ser utilizados em sistemas de média e alta potência;
+  * Exigem fontes de alimentação;
+  * A resposta em frequência está limitada à capacidade de resposta dos amplificadores operacionais utilizados;
+  * Não podem ser utilizados em sistemas de média e alta potência;
