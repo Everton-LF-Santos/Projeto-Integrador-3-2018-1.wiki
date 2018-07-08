@@ -75,7 +75,7 @@ Para isso, existem topologias de circuito que fazem uso de amplificadores operac
 
 <p>O amplificador de instrumentação (figura 4) é um tipo específico de amplificador com algumas vantagens, tais como: resistência de entrada extremamente alta, resistência de saída menos e ganho de tensão em malha aberta maior que os amplificadores operacionais comuns; razão de rejeição de modo comum (CMRR: Commom-Mode Rejection Ratio) superior a 100 dB; tensão de offset de entrada e drift muito baixos (JÚNIOR, 2003 apud BARION;DOURADO, 2015).<p>
 
-![Figura 5 - Topologia do circuito do amplificador de instrumentação](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/AOP INSTR.png)
+![Figura 5 - Topologia do circuito do amplificador de instrumentação](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/AOP_INSTR.png)
 Fonte: FRANCO, 1998 apud PEPINO, 2007.
 
 <p>Este circuito é composto por dois estágios, sendo o primeiro composto pelos AOPs A1 e A2 e seus resistores, conectados na  configuração não-inversora, e o segundo pelo AOP A3 formando um amplificador diferencial, zerando o ganho de modo comum e fornecendo na sua saída o ganho diferencial total expresso na equação 1 (SEDRA;SMITH apud BARION;DOURADO, 2015). Nota-se que o ganho pode ser variado mudando-se o valor do resistor Rg.<p>
@@ -95,10 +95,10 @@ Amplificadores de sinais mioelétricos de superfície agem como amplificadores d
 
 <p>Os filtros mais utilizados são: passa-baixa (deixa passar apenas frequências abaixo da frequência de corte fc), passa-alta (deixa passar apenas frequências acima da frequência de corte fc), passa-faixa (deixa passar a faixa de frequência entre f1e f2) e rejeita-faixa (rejeita apenas às frequências entre  f1e f2) (SEDRA;SMITH, 2007 apud LIMOLI, 2017). Na figura 5, é possível visualizar o comportamento destes principais filtros. A frequência de corte é definida como sendo a frequência para a qual a potência do sinal cai pela metade, o que é equivalente a uma atenuação de 3 decibéis (dB), como mostra a figura 11 (HUGHES, 1986 apud LIMOLI, 2017). Este conceito pode ser visualizado na figura 6.<p>
 
-![Figura 6 - Principais estruturas de filtros](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+![Figura 6 - Principais estruturas de filtros](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/filtrox.png)
 Fonte: LIMOLI (2017, p. 37).
 
-![Figura 7 - Conceito de frequência de corte](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/posicao_eletrodos.PNG)
+![Figura 7 - Conceito de frequência de corte](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/fcorte.png)
 Fonte: LIMOLI (2017, p. 37).
 
 <p>Nos filtros reais, a reta que liga a faixa de passagem da à faixa de bloqueio não é vertical como mostra a figura anterior, mas sim uma reta com inclinação proporcional a ordem do filtro. Essa ordem do filtro está relacionada com o grau da função de transferência (que é uma função matemática no domínio da frequência que caracteriza o filtro), quanto maior a ordem maior será o grau de inclinação da reta e mais complexo será o cálculo dos componentes utilizados. A função de transferência geral de um filtro de ordem n é dada por (CARTER, MANCINI, 2009 apud LIMOLI, 2017):<p>
