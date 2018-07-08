@@ -38,7 +38,7 @@ Fonte: Basmajian;De Luca, 1985 apud Caparelli, 2007.
 
 <p>De um modo geral, as bibliografias descrevem o sinal eletromiográfico de superfície com amplitude de pico a pico de dezenas de microvolts até 10 mV, com faixa de frequência de até 1 kHz, sendo a energia útil limitada até 500 Hz e a parcela significante desta energia, ou seja, que contêm informações relevantes, até 150Hz. Algumas bibliografias (KONRAD, 2006) estendem essa última faixa até 250Hz, apesar dos gráficos não indicarem grande relevância nesse trecho adicional. Vale ainda ressaltar, a título de conhecimento, que nos sinais de eletromiografia intramuscular, a faixa de frequência vai até 10 kHz.<p>
 
-![Figura 4 - Espectro de frequência/Energia do sinal EMG](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/espectro de frequencia.PNG)
+![Figura 4 - Espectro de frequência/Energia do sinal EMG](https://github.com/Everton-LF-Santos/Projeto-Integrador-3-2018-1/blob/Eletroneuromiografia-ENMG/images/espectro_de_frequencia.PNG)
 Fonte:Vilela, 2004 apud Caparelli, 2007.
 
 <h4> Ruídos <h4>
